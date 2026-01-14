@@ -1,0 +1,9 @@
+{
+  "host": "postgres",
+  "port": 5432,
+  "database": "dibimbing",
+  "user": "airflow_dbbg",
+  "password": "airflow_dbbg",
+  "schema": "weather",
+  "table_l1": "l1_weather_hourly"
+}

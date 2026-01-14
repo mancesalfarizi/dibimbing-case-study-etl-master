@@ -1,0 +1,10 @@
+{
+  "base_url": "https://api.open-meteo.com/v1/forecast",
+  "latitude": -6.2,
+  "longitude": 106.8,
+  "hourly": ["temperature_2m"],
+  "timezone": "Asia/Jakarta",
+  "timeout_sec": 30,
+  "retries": 3,
+  "backoff_sec": 2
+}

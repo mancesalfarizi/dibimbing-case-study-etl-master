@@ -1,0 +1,10 @@
+{
+  "endpoint": "minio:9000",
+  "access_key": "admin_dbbg",
+  "secret_key": "admin_dbbg",
+  "secure": false,
+  "bucket_raw": "dibimbing-etl-raw",
+  "bucket_staging": "dibimbing-etl-staging",
+  "raw_key_template": "source=open-meteo/ds={ds}/weather_raw.json",
+  "staging_key_template": "source=open-meteo/ds={ds}/weather_hourly.parquet"
+}

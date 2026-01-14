@@ -1,0 +1,31 @@
+{
+  "MINIO_CONFIG": {
+  "endpoint": "minio:9000",
+  "access_key": "admin_dbbg",
+  "secret_key": "admin_dbbg",
+  "secure": false,
+  "bucket_raw": "dibimbing-etl-raw",
+  "bucket_staging": "dibimbing-etl-staging",
+  "raw_key_template": "source=open-meteo/ds={ds}/weather_raw.json",
+  "staging_key_template": "source=open-meteo/ds={ds}/weather_hourly.parquet"
+},
+  "OPEN_METEO_CONFIG": {
+  "base_url": "https://api.open-meteo.com/v1/forecast",
+  "latitude": -6.2,
+  "longitude": 106.8,
+  "hourly": ["temperature_2m"],
+  "timezone": "Asia/Jakarta",
+  "timeout_sec": 30,
+  "retries": 3,
+  "backoff_sec": 2
+},
+  "POSTGRES_CONFIG": {
+    "host": "localhost",
+    "port": 5449,
+    "database": "dibimbing",
+    "user": "airflow_dbbg",
+    "password": "airflow_dbbg",
+    "schema": "weather",
+    "table_l1": "l1_weather_hourly"
+  }
+}
